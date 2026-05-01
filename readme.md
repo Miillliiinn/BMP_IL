@@ -9,11 +9,11 @@ Ce petit projet est un visualiseur d'images haute résolution (4K, 8K, 12K) au f
 *   **Gestion des signaux :** Fermeture propre du programme via l'interface ou par un signal d'interruption (`Ctrl+C`).
 
 ## 📁 Structure du Projet
-.
-├── img/        # Dossier contenant les images de test (.bmp)
-├── src/        # Code source (main.c)
-├── Makefile    # Script de compilation
-└── readme.md   # Documentation
+- .
+- ├── img/        # Dossier contenant les images de test (.bmp)
+- ├── src/        # Code source (main.c)
+- ├── Makefile    # Script de compilation
+- └── readme.md   # Documentation
 
 ## 🛠️ Prérequis
 *   **GCC** (ou un autre compilateur C)
